@@ -1,0 +1,10 @@
+2024-07-24 21:38:00 INFO  appium:126 - Appium Started Successfully!
+2024-07-24 21:38:00 INFO  appium:126 - Appium Started Successfully!
+2024-07-24 21:38:02 INFO  appium:24 - Test Passed: Login Button is visible
+2024-07-24 21:38:02 INFO  appium:24 - Test Passed: Login Button is visible
+2024-07-24 21:38:14 INFO  appium:39 - Test Passed: The Agentcode Field is visible
+2024-07-24 21:38:14 INFO  appium:39 - Test Passed: The Agentcode Field is visible
+2024-07-24 21:38:24 INFO  appium:53 - Test Passed: The Password Field is visible
+2024-07-24 21:38:24 INFO  appium:53 - Test Passed: The Password Field is visible
+2024-07-24 21:38:38 INFO  appium:68 - Test Passed: the AgentCode and Password Field is are Editable
+2024-07-24 21:38:38 INFO  appium:68 - Test Passed: the AgentCode and Password Field is are Editable

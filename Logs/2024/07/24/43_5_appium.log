@@ -1,0 +1,14 @@
+2024-07-24 21:43:52 INFO  appium:126 - Appium Started Successfully!
+2024-07-24 21:43:52 INFO  appium:126 - Appium Started Successfully!
+2024-07-24 21:43:54 INFO  appium:24 - Test Passed: Login Button is visible
+2024-07-24 21:43:54 INFO  appium:24 - Test Passed: Login Button is visible
+2024-07-24 21:44:05 INFO  appium:39 - Test Passed: The Agentcode Field is visible
+2024-07-24 21:44:05 INFO  appium:39 - Test Passed: The Agentcode Field is visible
+2024-07-24 21:44:12 INFO  appium:53 - Test Passed: The Password Field is visible
+2024-07-24 21:44:12 INFO  appium:53 - Test Passed: The Password Field is visible
+2024-07-24 21:44:23 INFO  appium:68 - Test Passed: the AgentCode and Password Field is are Editable
+2024-07-24 21:44:23 INFO  appium:68 - Test Passed: the AgentCode and Password Field is are Editable
+2024-07-24 21:44:31 INFO  appium:81 - Test Passed: The Submit Button is visible
+2024-07-24 21:44:31 INFO  appium:81 - Test Passed: The Submit Button is visible
+2024-07-24 21:44:46 INFO  appium:96 - Test Passed: The Set T-Pin page is visible
+2024-07-24 21:44:46 INFO  appium:96 - Test Passed: The Set T-Pin page is visible
